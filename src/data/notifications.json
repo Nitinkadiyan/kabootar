@@ -1,0 +1,5 @@
+[
+  {"id": "n1", "userId": "u1", "type": "Mention", "content": "Elena Rodriguez mentioned you in #design", "read": false, "timestamp": "2024-11-21T08:00:00Z"},
+  {"id": "n2", "userId": "u1", "type": "Task Assignment", "content": "You've been assigned to 'Review Design System'", "read": true, "timestamp": "2024-11-21T09:15:00Z"},
+  {"id": "n3", "userId": "u1", "type": "Meeting Reminder", "content": "Development Standup starting in 15 minutes", "read": false, "timestamp": "2024-11-21T08:45:00Z"}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "t1", "projectId": "p1", "name": "Design system implementation", "description": "Build reusable components with ShadCN.", "priority": "High", "status": "In Progress", "assignedTo": "u3", "dueDate": "2024-12-01"},
+  {"id": "t2", "projectId": "p1", "name": "Global Search AI Flow", "description": "Integrate Genkit flows for semantic search.", "priority": "Medium", "status": "Backlog", "assignedTo": "u2", "dueDate": "2024-12-15"},
+  {"id": "t3", "projectId": "p3", "name": "Update Hero images", "description": "Refresh stock photos on landing page.", "priority": "Low", "status": "Completed", "assignedTo": "u3", "dueDate": "2024-11-20"},
+  {"id": "t4", "projectId": "p1", "name": "Team Pulse Dashboard", "description": "Create the pulse summary component.", "priority": "High", "status": "Review", "assignedTo": "u1", "dueDate": "2024-11-30"}
+]

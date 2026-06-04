@@ -1,0 +1,7 @@
+[
+  {"id": "u1", "name": "Sarah Jenkins", "role": "Project Manager", "status": "Online", "avatar": "https://picsum.photos/seed/u1/100/100", "department": "Management"},
+  {"id": "u2", "name": "Marcus Chen", "role": "Senior Developer", "status": "Away", "avatar": "https://picsum.photos/seed/u2/100/100", "department": "Engineering"},
+  {"id": "u3", "name": "Elena Rodriguez", "role": "UI Designer", "status": "Online", "avatar": "https://picsum.photos/seed/u3/100/100", "department": "Design"},
+  {"id": "u4", "name": "David Smith", "role": "QA Engineer", "status": "Offline", "avatar": "https://picsum.photos/seed/u4/100/100", "department": "Engineering"},
+  {"id": "u5", "name": "Jessica Wu", "role": "Marketing Lead", "status": "Online", "avatar": "https://picsum.photos/seed/u5/100/100", "department": "Marketing"}
+]

@@ -1,0 +1,5 @@
+[
+  {"id": "mt1", "name": "Development Standup", "time": "09:00 AM", "room": "Development", "participants": ["u1", "u2", "u4"]},
+  {"id": "mt2", "name": "Design Review", "time": "02:00 PM", "room": "Design", "participants": ["u1", "u3"]},
+  {"id": "mt3", "name": "Project Sync", "time": "04:30 PM", "room": "General", "participants": ["u1", "u2", "u3", "u4", "u5"]}
+]

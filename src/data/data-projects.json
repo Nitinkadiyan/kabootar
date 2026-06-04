@@ -1,0 +1,6 @@
+[
+  {"id": "p1", "name": "TeamFlow Redesign", "description": "Revamping the core UI for the NextJS version.", "status": "Active", "progress": 65, "color": "#4F46E5"},
+  {"id": "p2", "name": "Mobile App Alpha", "description": "Initial development of the cross-platform mobile app.", "status": "On Hold", "progress": 20, "color": "#2563EB"},
+  {"id": "p3", "name": "Marketing Site Update", "description": "New landing pages for Q3 product launches.", "status": "Active", "progress": 88, "color": "#10B981"},
+  {"id": "p4", "name": "API Integration Layer", "description": "Building the middleware for future ASP.NET Core support.", "status": "Active", "progress": 42, "color": "#F59E0B"}
+]

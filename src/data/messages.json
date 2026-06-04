@@ -1,0 +1,5 @@
+[
+  {"id": "m1", "senderId": "u1", "channelId": "general", "content": "Welcome to TeamFlow everyone!", "timestamp": "2024-11-20T10:00:00Z"},
+  {"id": "m2", "senderId": "u3", "channelId": "design", "content": "I've uploaded the new Figma links to the project docs.", "timestamp": "2024-11-20T11:30:00Z"},
+  {"id": "m3", "senderId": "u2", "channelId": "development", "content": "Working on the Board drag-and-drop today.", "timestamp": "2024-11-20T12:00:00Z"}
+]
